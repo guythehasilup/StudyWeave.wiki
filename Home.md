@@ -1,17 +1,13 @@
 # StudyWeave Wiki
 
-This wiki records the current product and engineering decisions for StudyWeave.
-
-> **Status:** The project is in planning and API-design stage. The documents describe the intended MVP, not completed functionality.
-
 ## What is StudyWeave?
 
 StudyWeave is a study workspace where one saved question contains:
 
-- the original academic question;
-- the student's attempted solution;
-- a structured initial AI analysis;
-- persistent follow-up questions and answers;
+- the original academic question.
+- the student's attempted solution.
+- a structured initial AI analysis.
+- persistent follow-up questions and answers.
 - searchable learning metadata.
 
 Leaving the page does not discard the discussion. The full learning thread is stored and can be reopened later.
