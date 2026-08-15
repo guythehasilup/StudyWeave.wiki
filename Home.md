@@ -16,12 +16,6 @@ Leaving the page does not discard the discussion. The full learning thread is st
 
 | Page | Contents |
 |---|---|
-| [Product overview](Product-Overview.md) | Problem, goals, MVP scope, and interface direction |
-| [Architecture](Architecture.md) | System boundaries, components, and AI integration |
-| [Data model](Data-Model.md) | Entities, identifiers, and question aggregate |
-| [API workflow](API-Workflow.md) | Current endpoints and request flows |
-| [Development guide](Development-Guide.md) | Proposed structure and engineering conventions |
-| [Roadmap](Roadmap.md) | Implementation phases and GitHub issues |
 
 ## Source of truth
 
